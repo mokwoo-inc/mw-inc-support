@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Plotform 지원</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff; --fg: #1d1d1f; --muted: #6e6e73; --line: #d2d2d7; --link: #0a66c2; --code: #f2f2f5;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "Apple SD Gothic Neo", "Hiragino Sans", "Noto Sans KR", sans-serif;
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #000000; --fg: #f5f5f7; --muted: #a1a1a6; --line: #3a3a3c; --link: #4da3ff; --code: #1c1c1e; }
+}
+body { margin: 0; background: var(--bg); color: var(--fg); }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 72px; overflow-wrap: anywhere; }
+nav { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 24px; }
+nav a, nav button { font: inherit; font-size: 0.95em; color: var(--link); background: none; border: 1px solid var(--line);
+  border-radius: 999px; padding: 4px 14px; text-decoration: none; cursor: pointer; }
+nav button[aria-pressed="true"] { background: var(--link); border-color: var(--link); color: var(--bg); }
+nav .spacer { flex: 1; }
+h1 { font-size: 1.9em; line-height: 1.25; margin: 0 0 8px; }
+h2 { font-size: 1.25em; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+a { color: var(--link); }
+.meta { color: var(--muted); }
+ul { padding-left: 1.3em; }
+li { margin: 6px 0; }
+code { font-family: ui-monospace, Menlo, monospace; font-size: 0.9em; background: var(--code); padding: 1px 4px; border-radius: 4px; }
+section + section { margin-top: 56px; }
+</style>
+</head>
+<body>
+<main>
+<nav>
+  <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
+  <button type="button" data-lang="en" aria-pressed="false">English</button>
+  <span class="spacer"></span>
+  <a href="privacy.html">개인정보 처리방침 · Privacy Policy</a>
+</nav>
+<section lang="ko" id="ko" data-title="Plotform 지원">
+<h1>Plotform 지원</h1>
+<p>지원, 버그 신고, 기능 요청:</p>
+<ul>
+  <li>문의: <a href="mailto:mokwooinc@gmail.com">mokwooinc@gmail.com</a></li>
+  <li>개인정보 처리방침: <a href="privacy.html">https://mokwoo-inc.github.io/mw-inc-support/plotform/privacy.html</a></li>
+  <li>앱 안: 설정에 「지원」·「개인정보 처리방침」 링크와 「문의」, 「오픈소스 고지」가 있습니다. iPad는 사이드바 아래의 「설정」, Mac은 Plotform 메뉴의 「설정…」입니다.</li>
+</ul>
+<h2>시작</h2>
+<ul>
+  <li>앱을 열면 이야기 목록이 나옵니다. 「예시」 표시가 붙은 예시 이야기를 열어 모든 화면을 둘러볼 수 있습니다. 예시에서 바꾼 내용은 저장되지 않습니다.</li>
+  <li>「새 이야기」(또는 예시 띠의 「내 이야기 만들기」)로 내 이야기를 만듭니다. 첫 이야기는 무료입니다.</li>
+  <li>이야기 파일은 늘 이용자의 폴더에 마크다운으로 있습니다. iPad는 「파일」 앱의 「나의 iPad › Plotform」, Mac은 이야기를 만들거나 열 때 고른 폴더입니다. 이야기 목록에서 행을 길게 누르거나(iPad) 오른쪽 클릭하면(Mac) 「파일 앱에서 보기」·「Finder에서 보기」로 그 폴더가, 「백업 만들기…」로 폴더 전체를 담은 zip이 나옵니다. 예시 이야기는 백업이 없습니다.</li>
+</ul>
+<h2>AI (선택 기능)</h2>
+<ul>
+  <li>AI는 설정의 AI 칸에 자기 Anthropic API 키를 넣어야 동작합니다. AI로 처음 보내기 전에 「Anthropic으로 보낼까요?」를 묻고(키를 처음 넣을 때는 「허용」해야 키가 저장됩니다), 「허용」하기 전에는 아무것도 보내지 않습니다.</li>
+  <li>AI를 쓰면 그 장면에 필요한 글과 설정(독자에게 숨긴 내용 포함)이 이 기기에서 Anthropic에 직접 전송됩니다. 개발자는 그 글을 받지도 저장하지도 않습니다. 키는 이 기기의 Keychain에만 둡니다.</li>
+  <li>「비트 제안」·「본문 생성」·「요약 만들기」를 누르기 전에 「보낼 내용」에서 보낼 블록을 보고 끌 수 있습니다. 요소 화면의 「AI 포함 규칙」에서 「AI에 보내지 않음」으로 표시한 요소는 보내지 않습니다.</li>
+  <li>앱은 「진상」 같은 제목이나 양식에서 숨김으로 표시된 절만 숨길 내용으로 알아봅니다. 그런 제목 없이 본문에 그냥 쓴 내용은 알아볼 수 없으니 「보낼 내용」에서 확인해 주세요.</li>
+  <li>키 없이: 「보낼 내용」의 「복사」로 같은 내용을 다른 도구에 붙여 쓰고, 받은 답을 후보 칸의 「붙여 넣어 후보로」로 넣을 수 있습니다.</li>
+  <li>AI 답은 후보로만 들어가고, 「채택」해야 본문이 됩니다.</li>
+  <li>요금은 연결한 Anthropic 계정에 청구됩니다.</li>
+  <li>장면에 AI 단추 대신 「챕터 없음」·「사건 없음」이 보이면, 그 장면을 「서술 순서」에서 챕터에 넣고 사건을 붙이면 단추가 나옵니다.</li>
+</ul>
+<h2>구입·구독</h2>
+<ul>
+  <li>Pro: 월 구독, 연 구독(1개월 무료 체험), 평생 구입. 한 번 구입하면 같은 Apple 계정의 iPad와 Mac에서 함께 씁니다.</li>
+  <li>무료로 모든 화면과 쓰기·원고 내보내기, 이야기 하나를 씁니다(예시 이야기는 세지 않습니다). Pro는 이야기를 여러 개 만들고, 다른 이야기 폴더를 열거나 가져오고, 이야기를 통째로 백업(zip)하게 합니다.</li>
+  <li>구독을 해지하거나 환불받아 무료로 돌아가도 그동안 연 이야기는 열기·편집·원고 내보내기가 그대로 됩니다. 새로 만들기·다른 이야기 가져오기·통째 백업만 Pro가 필요합니다. 이야기 파일은 늘 이용자의 폴더에 그대로 있습니다.</li>
+  <li>구독은 해지하기 전까지 자동으로 갱신됩니다. 무료 체험을 갱신하지 않으려면 체험이 끝나기 최소 24시간 전에 해지하세요. 해지: iPad는 설정에서 이름을 탭한 뒤 「구독」, Mac은 App Store 사이드바 아래의 이름을 클릭한 뒤 「구독」. 구독 중이면 앱 설정 Pro 묶음의 「구독 관리」로도 열 수 있습니다.</li>
+  <li>구매 복원: 앱 설정 Pro 묶음의 「구매 복원」. 새 기기나 다시 설치한 뒤에 누릅니다.</li>
+  <li>코드가 있으면: 앱 설정 Pro 묶음의 「코드 입력」.</li>
+  <li>환불: Apple이 처리합니다. <a href="https://reportaproblem.apple.com">https://reportaproblem.apple.com</a> 에서 Apple 계정으로 로그인해 요청합니다. 개발자는 환불을 직접 해 드릴 수 없습니다.</li>
+  <li>구입이 반영되지 않으면: 「구매 복원」을 누른 뒤에도 그대로라면 앱 버전·기기·구입한 날짜를 적어 <a href="mailto:mokwooinc@gmail.com">mokwooinc@gmail.com</a>로 보내 주세요. 결제 수단 정보는 보내지 마세요.</li>
+</ul>
+<h2>문제 신고</h2>
+<p>앱 버전, 기기(iPad·Mac)와 OS 버전, 어느 화면에서 무엇을 했는지 적어 주세요. AI 문제라면 고른 모델과 화면에 뜬 오류 문구를 함께 적어 주세요. API 키는 보내지 마세요. 앱 설정의 「문의」를 누르면 버전·OS·기기 종류가 채워진 메일 창이 열립니다.</p>
+<h2>면책</h2>
+<p>이 앱은 있는 그대로 제공되며, 법이 허용하는 최대 범위에서 명시적이거나 묵시적인 어떤 보증도 하지 않습니다. 데이터의 손실·손상·변경, 동기화 실패, 결과의 부정확함, 업무 중단을 포함해 앱의 사용 또는 사용 불능으로 생긴 모든 손해에 대해 법이 허용하는 최대 범위에서 책임을 지지 않습니다. 중요한 데이터는 직접 백업해 주세요. 앱 사용에는 Apple 표준 최종 사용자 사용권 계약(<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a>)이 적용되며, 이 내용은 법으로 배제하거나 제한할 수 없는 이용자의 권리에는 영향을 주지 않습니다.</p>
+<p>AI가 만든 글의 정확함·독창성·권리 관계를 보장하지 않으며, 연결한 AI 서비스의 요금과 약관은 이용자에게 적용됩니다.</p>
+<p>© 2026 Mokwoo</p>
+</section>
+<section lang="en" id="en" data-title="Plotform Support">
+<h1>Plotform Support</h1>
+<p>For support, bug reports, or feature requests:</p>
+<ul>
+  <li>Contact: <a href="mailto:mokwooinc@gmail.com">mokwooinc@gmail.com</a></li>
+  <li>Privacy policy: <a href="privacy.html">https://mokwoo-inc.github.io/mw-inc-support/plotform/privacy.html</a></li>
+  <li>In the app: Settings has "Support" and "Privacy Policy" links, "Contact Support", and "Acknowledgements". On iPad, Settings is at the bottom of the sidebar; on Mac, choose Plotform &gt; Settings….</li>
+</ul>
+<h2>Getting started</h2>
+<ul>
+  <li>The app opens to your story list. Open the example story, marked "Example", to look around every view. Changes to the example are not saved.</li>
+  <li>Press "New Story" (or "Create My Story" in the example bar) to make your own story. Your first story is free.</li>
+  <li>Your story files are always Markdown files in your own folder: on iPad, "On My iPad › Plotform" in the Files app; on Mac, the folder you chose when you made or opened the story. In the story list, touch and hold a row (iPad) or Control-click it (Mac) and choose "Show in Files" / "Show in Finder" to open that folder, or "Create Backup…" to make a zip of the whole folder. The example story has no backup.</li>
+</ul>
+<h2>AI (optional)</h2>
+<ul>
+  <li>AI works only after you enter your own Anthropic API key in the AI section of Settings. Before anything is first sent to AI, the app asks "Send to Anthropic?" (when you first enter a key, the key is saved only after you choose "Allow"), and nothing is sent until you choose "Allow".</li>
+  <li>When you use AI, the text and story notes needed for that scene, including details you've hidden from readers, are sent from your device directly to Anthropic with your own key. We neither receive nor store it. The key is kept only in this device's Keychain.</li>
+  <li>Before you press "Suggest Beats", "Generate Text", or "Write Summary", "What Will Be Sent" shows every block and lets you turn blocks off. Elements set to "Never Send to AI" under "AI Inclusion" on the element's page are not sent.</li>
+  <li>The app recognizes hidden content only in a section with a heading such as "Truth" or a section its template marks as hidden. Text written in the body without such a heading cannot be recognized, so check "What Will Be Sent" before sending.</li>
+  <li>Without a key: "Copy" in "What Will Be Sent" puts the same text on the clipboard for use in another tool, and "Paste as Candidate" in the candidates column brings an answer back.</li>
+  <li>AI answers arrive only as candidates; nothing becomes your text until you choose "Accept".</li>
+  <li>Charges go to the Anthropic account you connect.</li>
+  <li>If a scene shows "No Chapter" or "No Events" instead of the AI buttons, put the scene in a chapter in "Telling Order" and link an event to it.</li>
+</ul>
+<h2>Purchases and subscriptions</h2>
+<ul>
+  <li>Pro: monthly subscription, yearly subscription (1-month free trial), or lifetime purchase. One purchase covers iPad and Mac on the same Apple Account.</li>
+  <li>Free: every view, all writing and manuscript export, and one story (the example story is not counted). Pro lets you create more stories, open or import other story folders, and back up a whole story as a zip.</li>
+  <li>If you cancel or are refunded and go back to free, the stories you opened before still open, edit, and export. Only creating, importing other stories, and the whole-story backup need Pro. Your story files always stay in your own folder.</li>
+  <li>Subscriptions renew automatically until cancelled. If you don't want a free trial to renew, cancel it at least 24 hours before the trial ends. To cancel: on iPad, in Settings tap your name, then Subscriptions; on Mac, in the App Store click your name at the bottom of the sidebar, then Subscriptions. While subscribed, "Manage Subscription" in the Pro section of the app's Settings opens it too.</li>
+  <li>Restore: "Restore Purchases" in the Pro section of the app's Settings. Use it on a new device or after reinstalling.</li>
+  <li>If you have a code: "Redeem Code" in the Pro section of the app's Settings.</li>
+  <li>Refunds are handled by Apple: sign in with your Apple Account at <a href="https://reportaproblem.apple.com">https://reportaproblem.apple.com</a> and request one. We cannot issue refunds ourselves.</li>
+  <li>If a purchase does not show up after Restore Purchases, email <a href="mailto:mokwooinc@gmail.com">mokwooinc@gmail.com</a> with the app version, device, and purchase date. Never send payment details.</li>
+</ul>
+<h2>Reporting a problem</h2>
+<p>Include the app version, your device (iPad or Mac) and OS version, and what you did on which screen. For an AI problem, also include the selected model and the error message shown. Never send your API key. "Contact Support" in the app's Settings opens a mail with the version, OS, and device filled in.</p>
+<h2>Disclaimer</h2>
+<p>This app is provided "as is", without warranty of any kind, express or implied, to the maximum extent permitted by law. To the maximum extent permitted by law, we are not liable for any damages arising from the use of or inability to use the app, including loss, corruption or alteration of data, sync failures, inaccurate results, or business interruption. Please keep your own backups of important data. Use of the app is governed by Apple's Standard End User License Agreement (<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a>). Nothing here limits rights that cannot be excluded or limited by law.</p>
+<p>AI-generated text is provided without any guarantee of accuracy, originality, or rights; charges and terms of the AI service you connect apply to you.</p>
+<p>© 2026 Mokwoo</p>
+</section>
+</main>
+<script>
+(function () {
+  var buttons = document.querySelectorAll('nav button[data-lang]');
+  function show(lang) {
+    document.querySelectorAll('section[lang]').forEach(function (s) { s.hidden = s.lang !== lang; });
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
+    document.documentElement.lang = lang;
+    document.title = document.querySelector('section[lang="' + lang + '"]').dataset.title;
+  }
+  buttons.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.lang); history.replaceState(null, '', '#' + b.dataset.lang); }); });
+  var hash = location.hash.slice(1);
+  var lang = hash === 'ko' || hash === 'en' ? hash : ((navigator.language || 'en').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en');
+  show(lang);
+})();
+</script>
+</body>
+</html>
