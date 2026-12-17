@@ -29,42 +29,89 @@
   <body>
     <p><a href="./">Local Scribe Note Support</a></p>
     <h1>Local Scribe Note Privacy Policy</h1>
-    <p class="meta">Last updated: 2026-11-25</p>
+    <p class="meta">Effective date: 2026-12-17</p>
 
     <p>
-      Local Scribe Note processes audio transcription locally on your Mac. We do not collect,
-      sell, track, or upload your audio, transcripts, recordings, or app usage data.
+      This policy covers Local Scribe Note for Mac and iPhone. Recording and transcription run on your device.
+      We do not collect, sell, or track your audio, transcripts, recordings, or app usage data, and we run no servers.
     </p>
 
     <h2>Data Stored On Your Device</h2>
-    <p>Local Scribe Note may store the following data locally:</p>
     <ul>
-      <li>Audio recordings you create or import.</li>
-      <li>Transcripts, speaker labels, and related transcription metadata.</li>
-      <li>App preferences such as selected model, language, appearance, and recording settings.</li>
-      <li>Locally generated diagnostic artifacts for your own review and troubleshooting.</li>
+      <li>Audio recordings you make or import.</li>
+      <li>Transcripts, titles, speaker names, and related transcription data.</li>
+      <li>Your list of commonly misheard words.</li>
+      <li>App settings such as the transcription model, language, and recording options.</li>
+      <li>Your Pro status and today's free transcription time, kept in the device's Keychain.</li>
+      <li>On the Mac, diagnostic files the app writes beside a transcript for your own troubleshooting.</li>
     </ul>
     <p>
-      This data remains on your device unless you choose to export, share, copy, or otherwise move it.
+      Apart from iCloud Library (below), this data leaves your device only when you export, share, copy, or move it yourself.
+    </p>
+
+    <h2>iCloud Library (optional)</h2>
+    <p>
+      iCloud Library is off until you turn it on in the app's Settings (Mac: Settings › General › iCloud Library;
+      iPhone: Library › More › Settings › iCloud Library). When it is on, your library — audio recordings, transcripts,
+      titles, speaker names, and your word list — is kept in the app's folder in your own iCloud Drive, so your Mac and
+      iPhone show the same library. This data is stored and synced by Apple under your Apple Account and
+      <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>, and it counts against your iCloud storage.
+      We operate no servers and cannot access your iCloud data.
+    </p>
+    <p>
+      You can turn iCloud Library off on each device at any time. The recordings are then downloaded to that device;
+      the copies in iCloud and on your other devices stay as they are. To remove recordings from iCloud, delete them in the
+      app while iCloud Library is on, or delete the app's data in your device's iCloud storage settings.
+      App settings, your Pro status, and today's free transcription time are not synced by the app.
     </p>
 
     <h2>Network Use</h2>
+    <p>Audio and transcripts are never uploaded for transcription. The app uses the network only to:</p>
+    <ul>
+      <li>
+        Mac: download the transcription (Whisper) models and speaker separation models you ask for, over HTTPS from
+        Hugging Face (huggingface.co, repositories argmaxinc/whisperkit-coreml and argmaxinc/speakerkit-coreml).
+        Downloaded files are checked with SHA-256. As with any web download, Hugging Face receives your IP address
+        and the files requested; its own privacy policy applies.
+      </li>
+      <li>
+        Mac (macOS 26 or later) and iPhone: let the system download Apple's speech recognition data for the language
+        you transcribe, from Apple, when it is not already on the device.
+      </li>
+      <li>Sync your library through Apple's iCloud, only if iCloud Library is on.</li>
+      <li>Make and restore in-app purchases through the App Store.</li>
+    </ul>
+
+    <h2>Purchases</h2>
     <p>
-      Local Scribe Note may use the network to download speech recognition and speaker separation (diarization)
-      models that you request. Audio and transcript content is not uploaded for transcription.
+      Pro is sold as in-app purchases (a monthly or yearly subscription, or a one-time lifetime purchase). Payments are
+      processed by Apple through the App Store. We do not receive your name, payment details, or Apple Account
+      information. The app checks your Pro status on the device with Apple's StoreKit, including whether you bought an
+      earlier paid version of the app.
     </p>
 
     <h2>Permissions</h2>
+    <ul>
+      <li>Microphone (Mac and iPhone): to record.</li>
+      <li>
+        System audio recording (Mac): only when you choose the "System Audio" or "Microphone and System Audio" source,
+        for example to transcribe a meeting.
+      </li>
+    </ul>
     <p>
-      Local Scribe Note requests microphone access to record your voice and system audio capture permission
-      when you choose to transcribe system or meeting audio. Accessibility permission may be requested
-      only if you enable auto-paste.
+      Transcription uses on-device speech models (Whisper on the Mac, Apple's on-device speech recognition on the Mac
+      and iPhone). The app does not ask for the separate Speech Recognition permission.
     </p>
 
     <h2>Data Collection</h2>
     <p>
-      Local Scribe Note does not collect personal data, analytics, advertising identifiers, crash reports,
-      or tracking data.
+      Local Scribe Note does not collect personal data, analytics, advertising identifiers, crash reports, or tracking
+      data, and it contains no advertising or analytics SDKs.
+    </p>
+
+    <h2>Changes</h2>
+    <p>
+      If this policy changes, we will update this page and its effective date.
     </p>
 
     <h2>Contact</h2>
@@ -75,38 +122,81 @@
 
     <section id="ko" lang="ko">
       <h2>한국어</h2>
+      <p class="meta">시행일: 2026-12-17</p>
 
       <p>
-        Local Scribe Note 는 오디오 전사를 Mac 안에서 처리합니다. 오디오, 전사, 녹음, 앱 사용 정보를 수집·판매·추적하거나
-        올리지 않습니다.
+        이 방침은 Mac 과 iPhone 의 Local Scribe Note 에 적용됩니다. 녹음과 전사는 기기 안에서 합니다.
+        오디오, 전사, 녹음, 앱 사용 정보를 수집·판매·추적하지 않으며, 저희는 서버를 운영하지 않습니다.
       </p>
 
       <h3>기기에 저장되는 정보</h3>
       <ul>
         <li>내가 녹음하거나 가져온 오디오.</li>
-        <li>전사, 화자 이름표, 그와 관련된 전사 정보.</li>
-        <li>고른 모델, 언어, 화면 모양, 녹음 설정 같은 앱 설정.</li>
-        <li>내가 직접 살펴보고 문제를 찾도록 기기 안에서 만든 진단 파일.</li>
+        <li>전사, 제목, 화자 이름, 그와 관련된 전사 정보.</li>
+        <li>자주 틀리는 낱말 목록.</li>
+        <li>전사 모델, 언어, 녹음 옵션 같은 앱 설정.</li>
+        <li>Pro 여부와 오늘 쓴 무료 전사 시간(기기의 키체인에 보관).</li>
+        <li>Mac 에서는 내가 문제를 찾도록 전사 옆에 만드는 진단 파일.</li>
       </ul>
       <p>
-        이 정보는 내가 내보내기, 공유, 복사, 이동을 하지 않는 한 기기에 남습니다.
+        아래 iCloud 보관함을 빼면, 이 정보는 내가 직접 내보내기, 공유, 복사, 이동을 할 때만 기기 밖으로 나갑니다.
+      </p>
+
+      <h3>iCloud 보관함(선택)</h3>
+      <p>
+        iCloud 보관함은 내가 앱 설정에서 켜기 전까지 꺼져 있습니다(Mac: 설정 › 일반 › iCloud 보관함, iPhone: 보관함 ›
+        더 보기 › 설정 › iCloud 보관함). 켜면 보관함 — 오디오 녹음, 전사, 제목, 화자 이름, 낱말 목록 — 이 내 iCloud Drive
+        의 앱 폴더에 보관되어 Mac 과 iPhone 이 같은 보관함을 봅니다. 이 정보는 내 Apple 계정 아래에서 Apple 이 저장하고
+        동기화하며 <a href="https://www.apple.com/kr/legal/privacy/">Apple 개인정보 처리방침</a>이 적용되고, 내 iCloud
+        저장 공간을 씁니다. 저희는 서버를 운영하지 않으며 내 iCloud 데이터에 접근할 수 없습니다.
+      </p>
+      <p>
+        iCloud 보관함은 기기마다 언제든 끌 수 있습니다. 끄면 녹음을 그 기기에 받아 두고, iCloud 와 다른 기기의 녹음은
+        그대로 남습니다. iCloud 에서 녹음을 없애려면 iCloud 보관함이 켜진 상태에서 앱에서 지우거나, 기기의 iCloud
+        저장 공간 설정에서 이 앱의 데이터를 지웁니다. 앱 설정, Pro 여부, 오늘 쓴 무료 전사 시간은 앱이 동기화하지 않습니다.
       </p>
 
       <h3>네트워크 사용</h3>
+      <p>전사를 위해 오디오나 전사 내용을 올리지 않습니다. 네트워크는 다음에만 씁니다.</p>
+      <ul>
+        <li>
+          Mac: 내가 받기로 한 전사(Whisper) 모델과 화자 구분 모델을 Hugging Face(huggingface.co, 저장소
+          argmaxinc/whisperkit-coreml·argmaxinc/speakerkit-coreml)에서 HTTPS 로 받을 때. 받은 파일은 SHA-256 으로
+          확인합니다. 여느 웹 다운로드처럼 Hugging Face 는 내 IP 주소와 요청한 파일을 받으며, Hugging Face 의 방침이
+          적용됩니다.
+        </li>
+        <li>
+          Mac(macOS 26 이상)과 iPhone: 전사할 언어의 Apple 음성 인식 데이터가 기기에 없을 때 시스템이 Apple 에서 받을 때.
+        </li>
+        <li>iCloud 보관함을 켰을 때 Apple 의 iCloud 로 보관함을 동기화할 때.</li>
+        <li>App Store 를 통해 앱 안 구매와 구매 복원을 할 때.</li>
+      </ul>
+
+      <h3>구매</h3>
       <p>
-        내가 요청한 음성 인식 모델과 화자 구분 모델을 내려받을 때 네트워크를 쓸 수 있습니다. 전사를 위해 오디오나
-        전사 내용을 올리지 않습니다.
+        Pro 는 앱 안 구매(월 구독, 연 구독, 한 번 사는 평생 구매)로 팝니다. 결제는 App Store 를 통해 Apple 이 처리합니다.
+        저희는 이름, 결제 정보, Apple 계정 정보를 받지 않습니다. 앱은 Apple 의 StoreKit 으로 기기 안에서 Pro 여부를
+        확인하며, 이전 유료 판을 산 적이 있는지도 이렇게 확인합니다.
       </p>
 
       <h3>권한</h3>
+      <ul>
+        <li>마이크(Mac·iPhone): 녹음하려고.</li>
+        <li>시스템 오디오 녹음(Mac): 회의 전사처럼 「시스템 오디오」나 「마이크 및 시스템 오디오」 소스를 골랐을 때만.</li>
+      </ul>
       <p>
-        내 목소리를 녹음하려고 마이크 권한을, 시스템 소리나 회의 소리를 전사하기로 했을 때 시스템 오디오 녹음 권한을
-        요청합니다. 손쉬운 사용 권한은 자동 붙여넣기를 켰을 때만 요청할 수 있습니다.
+        전사는 기기 안의 음성 모델(Mac 의 Whisper, Mac·iPhone 의 Apple 기기 내 음성 인식)로 합니다. 따로 음성 인식
+        권한을 요청하지 않습니다.
       </p>
 
       <h3>수집하지 않는 것</h3>
       <p>
-        개인정보, 사용 분석, 광고 식별자, 충돌 보고, 추적 데이터를 수집하지 않습니다.
+        개인정보, 사용 분석, 광고 식별자, 충돌 보고, 추적 데이터를 수집하지 않으며, 광고·분석 SDK 를 넣지 않았습니다.
+      </p>
+
+      <h3>바뀔 때</h3>
+      <p>
+        이 방침이 바뀌면 이 페이지와 시행일을 고칩니다.
       </p>
 
       <h3>문의</h3>
