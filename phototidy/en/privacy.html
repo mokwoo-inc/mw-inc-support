@@ -33,10 +33,10 @@
   <body>
     <p><a href="./">PhotoTidy Support</a> · <a href="../privacy.html">한국어</a></p>
     <h1>PhotoTidy Privacy Policy</h1>
-    <p class="meta">Effective date: 2026-11-25</p>
+    <p class="meta">Effective date: 2026-12-22</p>
 
     <p>
-      PhotoTidy (the "app") is operated by Mokwoo Inc. (목우 주식회사, "we").
+      PhotoTidy (the "app") is operated by Mokwoo Inc. (목우 주식회사, "we"). This policy covers PhotoTidy for iPhone and Mac.
       The app does not collect personal data. Photo analysis happens on your device; we run no server and receive neither your
       photos nor any information about them. The only things that leave your device are the Apple service requests listed under
       "What goes to Apple" below. There are no ads and no tracking.
@@ -44,13 +44,13 @@
 
     <h2>What the app reads</h2>
     <ul>
-      <li>Photo library: for the photos and videos you allow, the image, capture time, location stored in the photo (coordinates), file name, size, Favorite status and album membership. This is used to group similar photos and to find photos missing a location or time. If you allow selected photos only, only those are read.</li>
+      <li>Photo library: for the photos and videos you allow, the image, capture time, location stored in the photo (coordinates), file name, size, Favorite status and album membership. This is used to group similar photos and to find photos missing a location or time. If you allow selected photos only on the iPhone, only those are read.</li>
       <li>The app does not read your device's current location and does not ask for location permission.</li>
     </ul>
 
     <h2>What the app changes</h2>
     <ul>
-      <li>Deleting: only photos you mark to delete, and only after you allow it in iOS's confirmation. Deleted photos go to Recently Deleted in the Photos app. When deleting, a location, earlier capture time, Favorite status and album membership that only the deleted photos had are moved to the first photo you kept in that set.</li>
+      <li>Deleting: only photos you mark to delete, and only after you allow it in the system's (iOS or macOS) confirmation. Deleted photos go to Recently Deleted in the Photos app. When deleting, a location, earlier capture time, Favorite status and album membership that only the deleted photos had are moved to the first photo you kept in that set.</li>
       <li>Writing location and time: only suggestions you accept or values you enter yourself are written to that photo.</li>
     </ul>
 
@@ -70,7 +70,7 @@
       <li>Place search and maps (Apple Maps): searching for a place in the location editor sends your search text and the result you pick; viewing the map sends map requests for the visible area.</li>
       <li>iCloud Photos: analyzing or viewing a photo whose original is not on the device sends a request to download it from your own iCloud.</li>
       <li>App Store: purchases, restoring, purchase checks and code redemption are handled by the App Store. Codes are entered in the App Store sheet; neither the app nor we receive codes or payment information.</li>
-      <li>Rating requests: after photos are actually deleted (at most once every 14 days), the app may ask the system to show the rating prompt. iOS decides whether to show it, and Apple handles the response.</li>
+      <li>Rating requests: after you have tidied sets on at least five different days, the app may ask the system once, right after photos are deleted, to show the rating prompt (once per installation; it does not ask again). The system (iOS or macOS) decides whether to show it, and Apple handles the response.</li>
     </ul>
     <p>
       The app checks only whether an internet connection exists (so it does not send iCloud requests while offline) and does not
@@ -82,20 +82,20 @@
     <ul>
       <li>Photo index (photo identifiers, file names, capture times, coordinates, computed feature values and sharpness), kept in app storage so the library is not analyzed from scratch on every launch.</li>
       <li>Set list, keep and delete decisions and their history, skipped pairs, and write records for accepted locations and times, kept in app storage to resume where you left off and confirm writes finished.</li>
-      <li>Number of photos deleted in the last 60 days (time and count only) and the widget summary (sets left, deleted this week, analysis progress), kept in app storage and in the space shared by the app and its widget (App Group) for the Home Screen widget.</li>
-      <li>Settings, last tab and the date of the last rating request, kept in app settings (UserDefaults).</li>
-      <li>Free sets counted today, the date, and SHA-256 hashes of the counted sets' photo identifiers, kept in the iOS Keychain to count 5 free sets a day. They stay on this device only and are not synced with iCloud Keychain.</li>
+      <li>Number of photos deleted in the last 60 days (time and count only), kept in app storage. On the iPhone, this and the widget summary (sets left, deleted this week, analysis progress) are also kept in the space shared by the app and its widget (App Group) for the Home Screen widget. The Mac version has no widget.</li>
+      <li>Settings, the last tab (iPhone), and, for the rating request, the dates you tidied sets (up to five) and whether the app has already asked, kept in app settings (UserDefaults).</li>
+      <li>Free sets counted today, the date, and SHA-256 hashes of the counted sets' photo identifiers, kept in the device's Keychain to count 5 free sets a day. They stay on this device only and are not synced with iCloud Keychain.</li>
     </ul>
     <p>
-      Diagnostic logs stay on the device in the standard iOS log and the app does not send them. If you agreed to share with
-      app developers in iOS Settings, Apple may provide crash reports to the developer; that is an iOS feature.
+      Diagnostic logs stay on the device in the standard system log and the app does not send them. If you agreed to share with
+      app developers in your device's settings, Apple may provide crash reports to the developer; that is an iOS and macOS feature.
       If device backup (including iCloud Backup) is on, app storage may be included in your backup; we cannot access it.
     </p>
 
     <h2>What the app does not collect</h2>
     <p>
       No sign-up or sign-in. No ads, no reading of the advertising identifier, no tracking. No third-party SDKs such as
-      analytics, advertising or crash reporting tools. No syncing between devices.
+      analytics, advertising or crash reporting tools. No syncing between devices, including between your iPhone and your Mac.
     </p>
 
     <h2>Personal data we handle, retention, sharing and outsourcing</h2>
@@ -107,7 +107,8 @@
 
     <h2>Deletion</h2>
     <p>
-      Data on your device is destroyed when you delete the app, as iOS removes its app storage, app settings and widget space.
+      On the iPhone, data is destroyed when you delete the app, as iOS removes its app storage, app settings and widget space.
+      On the Mac, app storage and app settings may remain on the Mac after you delete the app.
       The daily free-set record (a date, a count and hashes) is in the Keychain and may remain on the device after you delete
       the app; erasing the device removes it.
     </p>
@@ -120,7 +121,7 @@
 
     <h2>Your rights</h2>
     <p>
-      All app data is on your device, and you can remove it yourself by deleting the app. To access, correct or delete an email
+      All app data is on your device, and you can remove it yourself (on the iPhone, by deleting the app). To access, correct or delete an email
       you sent us, contact us at the address below.
     </p>
 
