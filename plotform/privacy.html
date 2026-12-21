@@ -49,7 +49,7 @@ section + section { margin-top: 56px; }
 <ul>
   <li>이야기: 이야기·장면·요소·사건·지도·후보 글을 담은 마크다운 파일과 그림 파일입니다. iPad에서는 「파일」 앱의 「나의 iPad › Plotform」 폴더에, Mac에서는 이용자가 저장 창이나 「폴더 열기」로 고른 폴더에 둡니다. 함께 들어 있는 예시 이야기는 고쳐 볼 수 있지만 어디에도 저장되지 않습니다.</li>
   <li>가져온 그림: 파일·사진 고르기 창이나 끌어 놓기로 넣은 그림은 복사본이 이야기 폴더 안에만 저장됩니다. 원본과 사진 보관함은 바꾸지 않습니다.</li>
-  <li>앱 설정: 고른 AI 모델, 장면마다 「집중」으로 고른 항목(고른 글 구절 포함), 마지막으로 연 이야기는 앱 설정(UserDefaults)에 두며 기기 밖으로 나가지 않습니다. 집중 항목은 AI 요청 때만 「집중」 블록으로 갑니다.</li>
+  <li>앱 설정: 고른 AI 모델, 장면마다 「집중」으로 고른 항목(고른 글 구절 포함), 마지막으로 연 이야기, 이야기마다 띠의 축과 시점, 별점 요청을 위해 이야기를 고친 날(최근 닷새)과 요청했는지는 앱 설정(UserDefaults)에 두며 기기 밖으로 나가지 않습니다. 집중 항목은 AI 요청 때만 「집중」 블록으로 갑니다.</li>
   <li>무료 이야기 표시: 무료로 쓰는 「내 이야기」가 어느 것인지 가리키는 식별자를 이 기기의 Keychain에 둡니다. 앱을 다시 설치해도 같은 이야기를 무료로 열기 위해서입니다. 이야기 내용은 들어 있지 않습니다.</li>
   <li>구입 상태: Pro인지에 대한 마지막 확인 결과, 처음 실행한 날, 첫 결제 여부를 앱 설정에 둡니다. App Store에 물을 수 없을 때도 이용자의 이야기가 잠기지 않게 하기 위해서입니다.</li>
   <li>AI 키: 아래 「API 키」를 보세요.</li>
@@ -60,6 +60,7 @@ section + section { margin-top: 56px; }
 <h2>AI를 쓸 때</h2>
 <ul>
   <li>AI는 선택 기능입니다. 이용자가 설정의 AI 칸에 자기 Anthropic API 키를 넣고, 원고 화면에서 「비트 제안」·「본문 생성」·「요약 만들기」를 누르거나 「보낼 내용」의 「보내기」를 누를 때만 요청합니다. 키가 없거나 누르지 않으면 아무것도 보내지 않습니다.</li>
+  <li>인물·사건·순서를 짜는 설계 화면에는 AI가 없습니다. 앱이 이야기 구조를 제안하지 않으며, AI는 원고 화면의 위 세 동작에만 씁니다.</li>
   <li>AI를 쓰면 이용자가 넣은 자기 Anthropic 키로, 그 장면에 필요한 글과 설정(독자에게 숨긴 내용 포함)이 이 기기에서 Anthropic에 직접 전송됩니다. 개발자는 그 글을 받지도 저장하지도 않습니다. AI로 처음 보내기 전에 「Anthropic으로 보낼까요?」를 묻고, 「허용」하기 전에는 아무것도 보내지 않습니다. 키를 처음 넣을 때 묻고(「허용」해야 키가 저장됩니다), 이 기기에 「허용」 기록이 없으면(예: 앱을 다시 설치한 뒤) AI 단추를 누를 때 묻습니다.</li>
   <li>요청에는 이용자의 API 키가 인증 머리로 함께 가고, Anthropic은 요청의 IP 주소를 봅니다. 개발자는 둘 다 받지 않습니다.</li>
   <li>보내는 것은 그 동작에 필요한 이야기 조각입니다: 작업 지시, 문체, 프로젝트 소개(로그라인·장르·시놉시스), 「항상 포함」 요소와 이번 장면에 관련된 요소(시점 인물·참가자·장소·글에서 이름이 나온 요소)와 장면 시점의 상태, 앞 챕터·최근 장면 요약, 이번 사건, 비트·메모, 직전 장면 본문의 끝 2,000자, 시점 인물이 아는 것과 이 장면에서 드러내지 말 것. 「요약 만들기」는 작업 지시와 그 장면 본문만 보냅니다. 요소 화면의 「AI 포함 규칙」에서 「AI에 보내지 않음」으로 표시한 요소는 이름까지 보내지 않습니다(사건 제목·요약·본문에 직접 쓴 글자는 그대로 갑니다).</li>
@@ -80,9 +81,10 @@ section + section { margin-top: 56px; }
   <li>Pro는 App Store의 앱 내 구입입니다(월 구독, 연 구독, 평생 구입). 결제·영수증·환불은 Apple이 처리하며, 개발자는 이용자의 이름·결제 수단·Apple 계정을 받지 않습니다.</li>
   <li>구입했는지는 이 기기에서 App Store의 거래 기록으로 확인합니다. 개발자의 서버로 보내지 않습니다(서버가 없습니다).</li>
   <li>「구매 복원」과 「코드 입력」, 「구독 관리」도 App Store로 처리됩니다.</li>
-  <li>이야기를 서로 다른 날 닷새 이상 고친 뒤 한 번, Apple 별점 요청 창이 뜰 수 있습니다. 개발자는 그 결과를 받지 않습니다.</li>
   <li>구입하지 않아도 이야기 자료는 이용자의 폴더에 그대로 남고, 열기·편집·원고 내보내기는 언제든 됩니다.</li>
 </ul>
+<h2>별점 요청</h2>
+<p>이야기를 서로 다른 날 닷새 이상 고친 뒤, 장면 본문을 고쳐 마친 때에 Apple이 제공하는 별점 요청 창이 뜰 수 있습니다. 설치당 한 번뿐이며 결제와는 상관없습니다. 개발자는 그 결과를 받지 않습니다.</p>
 <h2>권한</h2>
 <p>Plotform은 사진 보관함·카메라·마이크·위치·연락처 권한을 요청하지 않습니다. 그림은 시스템 고르기 창에서 이용자가 고른 것만 받습니다. Mac 판은 앱 샌드박스 안에서 돌고, 이용자가 고른 파일과 AI 요청을 위한 네트워크 연결만 씁니다.</p>
 <h2>수집하지 않는 것</h2>
@@ -108,7 +110,7 @@ section + section { margin-top: 56px; }
 <ul>
   <li>Stories: Markdown and picture files holding your story, scenes, elements, events, maps, and candidate drafts. On iPad they are in the Files app under "On My iPad › Plotform"; on Mac they are in the folder you choose in the save panel or with "Open Folder". The bundled example story can be edited, but nothing you change in it is saved anywhere.</li>
   <li>Imported pictures: pictures you add from the file or photo picker, or by drag and drop, are copied into the story folder only. The originals and your photo library are not changed.</li>
-  <li>App settings: the chosen AI model, the items you picked with "Focus" for each scene (including picked phrases), and the story you last opened are kept in the app's settings (UserDefaults) and do not leave the device. Focus items go only in an AI request, as the "Focus" block.</li>
+  <li>App settings: the chosen AI model, the items you picked with "Focus" for each scene (including picked phrases), the story you last opened, each story's timeline axis and viewpoint, and, for the rating request, the days you edited stories (the last five) and whether it was asked are kept in the app's settings (UserDefaults) and do not leave the device. Focus items go only in an AI request, as the "Focus" block.</li>
   <li>Free story mark: an identifier that tells which story is your free one is kept in this device's Keychain, so that the same story opens free after a reinstall. It contains none of the story's content.</li>
   <li>Purchase state: the last answer about whether you have Pro, the date of the first launch, and whether a first payment has happened are kept in the app's settings, so your stories are not locked when the App Store cannot be reached.</li>
   <li>AI key: see "API key" below.</li>
@@ -119,6 +121,7 @@ section + section { margin-top: 56px; }
 <h2>When you use AI</h2>
 <ul>
   <li>AI is optional. It sends a request only after you enter your own Anthropic API key in the AI section of Settings and, in the manuscript, press "Suggest Beats", "Generate Text", or "Write Summary", or press "Send" in "What Will Be Sent". Without a key, or without pressing, nothing is sent.</li>
+  <li>The design views, where you lay out characters, events, and order, have no AI. The app does not suggest story structure; AI is used only for the three manuscript actions above.</li>
   <li>When you use AI, the text and story notes needed for that scene, including details you've hidden from readers, are sent from this device directly to Anthropic with your own Anthropic key. We neither receive nor store that text. Before anything is first sent to AI, the app asks "Send to Anthropic?", and nothing is sent until you choose "Allow". It asks when you first enter a key (the key is saved only after you choose "Allow"), and, if this device has no record of your "Allow" (for example, after reinstalling the app), when you press an AI button.</li>
   <li>Your API key goes with each request as its authentication header, and Anthropic sees the request's IP address. We receive neither.</li>
   <li>A request contains the story pieces that action needs: the task instruction, your style guide, the project introduction (logline, genre, synopsis), elements set to "Always Include" and the elements related to this scene (viewpoint character, participants, places, and elements named in the text) with their state at the scene's time point, summaries of earlier chapters and recent scenes, this scene's events, beats and notes, the last 2,000 characters of the previous scene, and what the viewpoint character knows and what this scene must not reveal. "Write Summary" sends only the instruction and that scene's text. Elements set to "Never Send to AI" under "AI Inclusion" on the element's page are never sent, not even their names (text you typed yourself in an event's title, summary, or body is sent as written).</li>
@@ -139,9 +142,10 @@ section + section { margin-top: 56px; }
   <li>Pro is an in-app purchase on the App Store (monthly subscription, yearly subscription, or lifetime purchase). Apple handles payment, receipts, and refunds; we do not receive your name, payment method, or Apple Account.</li>
   <li>Whether you have purchased is checked on this device from the App Store's transaction records. Nothing is sent to a server of ours (we run none).</li>
   <li>"Restore Purchases", "Redeem Code", and "Manage Subscription" also go through the App Store.</li>
-  <li>Once, after you have edited stories on five different days, Apple's rating request may appear. We do not receive its result.</li>
   <li>Your stories stay in your own folder whether or not you purchase, and opening, editing, and exporting the manuscript always work.</li>
 </ul>
+<h2>Rating request</h2>
+<p>After you have edited stories on five or more different days, Apple's rating request may appear when you finish editing a scene's text. It appears at most once per install and has nothing to do with payment. We do not receive its result.</p>
 <h2>Permissions</h2>
 <p>Plotform does not ask for access to your photo library, camera, microphone, location, or contacts. It receives only the pictures you choose in the system picker. The Mac version runs in the App Sandbox and uses only the files you choose and a network connection for AI requests.</p>
 <h2>Data collection</h2>
